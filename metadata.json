@@ -1,0 +1,6 @@
+{
+  "name": "VientoCyL Predict",
+  "description": "Presentación interactiva y exportador directo a PowerPoint (.pptx) del caso práctico Business Model Canvas: VientoCyL Predict (FP Zamora).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
